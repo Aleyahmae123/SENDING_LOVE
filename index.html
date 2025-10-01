@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>LOVE ME!!!?</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div id="wrapper">
+    <!-- Envelope initially visible -->
+    <div id="envelope">
+      <div id="envelope-icon">📩</div>
+      <div id="envelope-text">DONDON</div>
+    </div>
+
+    <!-- Content hidden initially -->
+    <div id="content">
+      <h2 id="question">Do you Love me?</h2>
+
+      <img
+        id="gif"
+        alt="gif"
+        src="https://media.giphy.com/media/FTGah7Mx3ss04PcasF/giphy.gif"
+      />
+
+      <div id="btn-group">
+        <button id="yes-btn">Yes</button>
+        <button id="no-btn">No</button>
+      </div>
+
+      <!-- Hidden SoundCloud player -->
+      <div id="player-wrapper" style="display: none;">
+        <iframe
+          id="soundcloud-widget"
+          src="https://w.soundcloud.com/player/?url=https%3A//api.soundcloud.com/tracks/2134494780&color=%23ff5500&auto_play=false&hide_related=false&show_comments=true&show_user=true&show_reposts=false&show_teaser=true&visual=false"
+          width="0"
+          height="0"
+          frameborder="no"
+          allow="autoplay"
+        ></iframe>
+      </div>
+
+      <!-- Lyrics (initially hidden) -->
+      <div
+        id="lyrics"
+        style="display: none; margin-top: 30px; max-width: 600px; text-align: center; color: #444; font-size: 1em; line-height: 1.6;"
+      >
+        <p>
+          <strong>Listen To this Song </strong>
+        </p>
+      </div>
+    </div>
+  </div>
+
+  <!-- SoundCloud Widget API -->
+  <script src="https://w.soundcloud.com/player/api.js"></script>
+  <script src="script.js" defer></script>
+
+</body>
+</html>
